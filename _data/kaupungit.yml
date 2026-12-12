@@ -239,7 +239,7 @@
   registeredon:
   url: http://pori.hacklab.fi/
   rss_url: http://pori.hacklab.fi/wordpress/?feed=rss2
-  status: restructuring
+  status: active
   txt: "Porin seudun hacklab kokoontuu vaihtelevissa paikoissa."
   pin: "pori_pin.png"
   logo: "pori.png"
@@ -247,11 +247,11 @@
   irc_network: "Freenode"
   twitter: "porihacklab"
   hacklabfi:
-    member: "no"
+    member: "yes"
     join_date: ""
     membercount_date: ""
     membercount: ""
-    last_check_date: ""
+    last_check_date: "2026-12-12"
     contact: "yhdistys@tiviasatakunta.fi"
 
 - kaupunki: Virrat Hacklab
