@@ -407,10 +407,10 @@
 
 - kaupunki: Hacklab Kuopio
   id: kuopio
-  lat: 62.8910889
-  lon: 27.6704609
+  lat: 62.8794984
+  lon: 27.6320755
   osoite: Kaivotie 38, 70700 Kuopio
-  officialname: Kuopio Hacklab ry
+  officialname: Hacklab Kuopio ry
   ytunnus: 3077591-5
   registeredin: Kuopio
   type: Yhdistys
@@ -418,7 +418,7 @@
   url: https://kuopio.hacklab.fi/
   rss_url:
   status: active
-  txt: "Yhteisöllinen työtila Kuopiossa. Avoimet ovet sunnuntaisin / torstaisin. Tule harrastamaan teknologian, tieteen, taiteen ja muiden tee-se-itse -juttujen kanssa."
+  txt: "Yhteisöllinen työtila Kuopiossa. Avoimet ovet torstaisin klo 18-22 ja sunnuntaisin klo 14-22. Tule harrastamaan teknologian, tieteen, taiteen ja muiden tee-se-itse -juttujen kanssa."
   pin: "kuopio_pin.png"
   logo: "kuopio.png"
   irc: ""
